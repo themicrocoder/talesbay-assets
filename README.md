@@ -1,2 +1,5 @@
 # talesbay-assets
-Public marketing assets for Talesbay (direct-link images for social/Buffer).
+
+Public, direct-link media for Talesbay social posts (for example Buffer).
+
+Files in this repo are meant to be fetched by their raw GitHub URL.
